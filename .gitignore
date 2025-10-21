@@ -1,0 +1,13 @@
+
+# Dependencies
+/node_modules
+
+# Build output
+/dist
+
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
